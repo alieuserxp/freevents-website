@@ -1,0 +1,76 @@
+# FREEVENTS — Implementação de animações e vídeos
+
+Analise o projeto existente e implemente as animações e integrações audiovisuais com base nos layouts aprovados de desktop e mobile.
+
+**REGRA PRINCIPAL: NÃO REDESENHAR O SITE.**
+
+Preserve integralmente o layout, a identidade visual, as cores, os espaçamentos, as proporções e a composição do Figma. Não altere o Hero nem substitua sua fotografia. O objetivo é adicionar movimento e funcionalidade ao design existente.
+
+## 1. Tipografia
+- Snaga é a fonte principal de TODO o conteúdo legível: títulos, textos, navegação, botões, formulários e legendas.
+- Utopia é complementar, utilizada pontualmente em frases editoriais e destaques em itálico.
+- Verifique o carregamento correto das fontes.
+
+## 2. Hero
+Manter a composição original, incluindo a fotografia recortada pela forma orgânica da logo.
+
+Adicionar apenas:
+- Fade suave na frase principal, alternando entre congresso, empresa e jeito.
+- Entrada inicial discreta do texto e botão.
+- Parallax muito sutil na fotografia, sem alterar seu recorte ou posicionamento.
+
+## 3. Seção Florianópolis — vídeos
+
+Manter os três espaços de vídeos verticais já definidos no layout.
+
+Integrar os seguintes vídeos:
+
+**Vídeo 1**
+https://www.youtube.com/shorts/-U7mhO9EH8s
+
+**Vídeo 2**
+https://www.youtube.com/shorts/9OHP-h9WQgQ
+
+**Vídeo 3 — violinista**
+https://www.youtube.com/shorts/U9j3l2aVE60
+
+Vídeo adicional disponível para futuras seções:
+https://www.youtube.com/shorts/Om22ZSJP01g
+
+Vídeo 5:
+https://www.youtube.com/shorts/9OHP-h9WQgQ
+
+Os vídeos devem manter formato vertical e dimensões iguais.
+
+**Animação de entrada:**
+- Começar abaixo da posição final, com opacidade zero.
+- Subir sequencialmente, um após o outro.
+- Combinar deslocamento vertical e fade.
+- Finalizar perfeitamente alinhados lado a lado.
+- Executar apenas uma vez quando a seção entrar na área visível.
+
+O vídeo do violinista deve ocupar a terceira posição, trazendo uma experiência musical e cultural para a apresentação.
+
+## 4. Animações complementares
+- Revelação dos títulos de baixo para cima, utilizando máscara.
+- Fotografias reveladas suavemente.
+- Cards de serviços e artigos aparecendo em sequência.
+- Zoom fotográfico mínimo nos hovers.
+- Botões com transições discretas.
+- Parallax leve na fotografia panorâmica das experiências.
+
+## 5. Responsividade e performance
+- Adaptar as animações para desktop e mobile.
+- No celular, empilhar os vídeos ou utilizar uma composição horizontal navegável, sem comprimir os vídeos.
+- Respeitar prefers-reduced-motion.
+- Utilizar carregamento lazy para os vídeos.
+- Evitar reprodução automática com áudio.
+- Não carregar todos os vídeos antecipadamente.
+- Evitar bibliotecas desnecessárias.
+
+## 6. Implementação
+Antes de modificar o código, analise a estrutura existente e identifique a tecnologia utilizada.
+
+Não substituir componentes funcionais nem alterar conteúdos aprovados.
+
+Ao finalizar, informe quais arquivos foram modificados, como os vídeos foram incorporados e quais animações foram implementadas.
